@@ -514,7 +514,7 @@ Come dimenticare poi il giorno in cui abbiamo detto addio a Zia Marité, quando 
     brano: "CORALINE",
     artista: "Måneskin",
     titolo: "",
-    testo: `Questa canzone sarà per sempre associata alla magnifica performance che io e Martina abbiamo tenuto davanti alla porta rigorosamente chiuda di Ottavia mentre era malata di covid. Ottavia, proprio come Coraline, non riusciva a passare nemmeno da una misera porta, ma io so che la nostra performance l'abbia salvata. Come la magia d'amore pichi pichi.`,
+    testo: `Questa canzone sarà per sempre associata alla magnifica performance che io e Martina abbiamo tenuto davanti alla porta rigorosamente chiuda di Ottavia mentre era malata di covid. Ottavia, proprio come Coraline, non riusciva a passare nemmeno da una misera porta, ma io so che la nostra performance l'ha salvata. Come la magia d'amore pichi pichi.`,
     immagini: ["Coraline.jpeg"],
   },
 
@@ -566,7 +566,7 @@ Per anni ho cercato invano di scoprire quale fosse la canzone a cui apparteneva 
     brano: "To Be Human",
     artista: "MARINA",
     titolo: "",
-    testo: `Come tutti quelli che sono cresciuti cristiani (cattolico nel mio caso), ho dei traumi irrisolti con la figura di Dio. Questa canzone li ha allo stesso tempo espressi e dall'altro lato li ha aiutati. "The missiles and the bombs sound like melodie gone wrong" o "And if there is a God, THEY'll know way it's so hard to be human". VOGLIO DIRE!! God come una they/them icon.`,
+    testo: `Come tutti quelli che sono cresciuti cristiani (cattolico nel mio caso), ho dei traumi irrisolti con la figura di Dio. Questa canzone li ha allo stesso tempo espressi e dall'altro lato li ha aiutati. "The missiles and the bombs sound like melodies gone wrong" o "And if there is a God, THEY'll know way it's so hard to be human". VOGLIO DIRE!! God come una they/them icon.`,
     immagini: [],
   },
 
@@ -586,7 +586,7 @@ Per anni ho cercato invano di scoprire quale fosse la canzone a cui apparteneva 
     brano: "Audition (The Fools Who Dream)",
     artista: "Emma Stone",
     titolo: "",
-    testo: `Ci sono persone (o deficienti, che dir si voglia) che non hanno apprezzato questo film. Sarà che sono molto bianco (anche se sono cinese), ma io l'ho amato. Secondo me semplicemente la gente vuole essere troppo alternativa e non abbastanza White barista in LA named Kayleigh per capire che in realtà questa è una perfetta canzone per descrivere la spara creativa dietro all'essere umani: l'alcolismo.`,
+    testo: `Ci sono persone (o deficienti, che dir si voglia) che non hanno apprezzato questo film. Sarà che sono molto bianco (anche se sono cinese), ma io l'ho amato. Secondo me semplicemente la gente vuole essere troppo alternativa e non abbastanza White barista in LA named Kayleigh per capire che in realtà questa è una perfetta canzone per descrivere la spark creativa dietro all'essere umani: l'alcolismo.`,
     immagini: [],
   },
 
@@ -646,7 +646,7 @@ Letteralmente donna che sfida gli dei per il suo uomo. Valchiria. Mother.`,
     brano: "On My Own",
     artista: "Samantha Barks",
     titolo: "",
-    testo: `In tempi passati ascoltavo questa canzone ed ero io Eponine. Al liceo quando avevo delle crush immense per **********, ************, *********** e ********* ascoltavo questa canzone e sentivo molto il "On my Town pretendi that he's beside me". E dio quanto ho pianto.
+    testo: `In tempi passati ascoltavo questa canzone ed ero io Eponine. Al liceo quando avevo delle crush immense per **********, ************, *********** e ********* ascoltavo questa canzone e sentivo molto il "On my own pretending that he's beside me". E dio quanto ho pianto.
 
 In tempi più recenti invece mi capita spesso mentre sto costruendo case su the Sims. Allora inizio a fare una performance di hip sync per me e me soltanto che farebbe commuovere persino Michelle Visage e inizio a singhiozzare.`,
     immagini: [],
@@ -728,7 +728,7 @@ In tempi più recenti invece mi capita spesso mentre sto costruendo case su the 
     brano: "Haircut",
     artista: "Jerry Goldsmith",
     titolo: "",
-    testo: `Non sono sicuro del perché ho messo questa ma play. Cioè, Mulan che si taglia i capelli.. serve altro? Oddio mentre scrivo questo ho appena avuto un flash della recita che la classe di cinese più grande della nostra aveva fatto su Mulan in cui Susanna faceva il padre di Mulan e urlava "Muuuuuuuulaaan"! Iconico.`,
+    testo: `Non sono sicuro del perché ho messo questa ma slay. Cioè, Mulan che si taglia i capelli.. serve altro? Oddio mentre scrivo questo ho appena avuto un flash della recita che la classe di cinese più grande della nostra aveva fatto su Mulan in cui Susanna faceva il padre di Mulan e urlava "Muuuuuuuulaaan"! Iconico.`,
     immagini: [],
   },
 
@@ -986,7 +986,7 @@ Comunque ho sempre voluto riuscire a fare il ragno di carta come Jack ma non ci 
     brano: "Cha Cha Cha",
     artista: "Käärijä",
     titolo: "",
-    testo: `L'ultima canzone Eurovision per cui abbia tifato e, purtroppo, come sempre quando tifo per qualcosa quella cosa è destinata a perdere. Però mi ha stimolato ad 1 anno di stream su duolingo per imparare il finlandese e mi ha portato a conoscere tante altre canzoni bellissime che senza di lui non avrei mai sentito. KIPPIS quindi.`,
+    testo: `L'ultima canzone Eurovision per cui abbia tifato e, purtroppo, come sempre quando tifo per qualcosa quella cosa è destinata a perdere. Però mi ha stimolato ad 1 anno di streak su duolingo per imparare il finlandese e mi ha portato a conoscere tante altre canzoni bellissime che senza di lui non avrei mai sentito. KIPPIS quindi.`,
     immagini: [],
   },
 
@@ -1050,7 +1050,7 @@ So che è molto stupido, ma con il fatto che quella sera ce l'ha fatta sentire i
     brano: "夕陽之歌",
     artista: "Anita Mui",
     titolo: "",
-    testo: `Una sera ero nella nuova casa con Edoardo, stavamo aspettando Ottavia che nonostante fosse praticamente vicina di casa era costantemente in ritardo... e allora come tutti i bravi gay abbiamo iniziato a guardare video musicali. Siamo partiti dalla canzone della vecchia cinese che fa "Yue Lai Yue Hao". Molto bella non c'è che dire, ma poi YouTube mi suggerisce tra i consigliati un video nella cui preview c'è una donna con una specie di velo da sposa in testa. Clicco e il mio mondo è cambiato. Anita Cui, cantante, attrice, filantropa, modella... MOTHER.`,
+    testo: `Una sera ero nella nuova casa con Edoardo, stavamo aspettando Ottavia che nonostante fosse praticamente vicina di casa era costantemente in ritardo... e allora come tutti i bravi gay abbiamo iniziato a guardare video musicali. Siamo partiti dalla canzone della vecchia cinese che fa "Yue Lai Yue Hao". Molto bella non c'è che dire, ma poi YouTube mi suggerisce tra i consigliati un video nella cui preview c'è una donna con una specie di velo da sposa in testa. Clicco e il mio mondo è cambiato. Anita Mui, cantante, attrice, filantropa, modella... MOTHER.`,
     immagini: [],
   },
 
@@ -1162,7 +1162,9 @@ Questo mi ha portato a scoprire davvero questa canzone e la carica di energia ch
     brano: "Free",
     artista: "Florence + The Machine",
     titolo: "",
-    testo: `"Sometimes I wonder if I should be medicated, if I would feel better just slightly sedated" Chi non l'ha mai pensato almeno una volta? Forse gli etereo bro alfa che dominano il mondo e che non hanno problemi. I no, e quindi " Is this how it is?
+    testo: `"Sometimes I wonder if I should be medicated, if I would feel better just slightly sedated" Chi non l'ha mai pensato almeno una volta? Forse gli etereo bro alfa che dominano il mondo e che non hanno problemi. Io no, e quindi 
+
+"Is this how it is?
 
 Is this how it's always been?
 
