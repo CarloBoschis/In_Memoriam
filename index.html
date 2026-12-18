@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In memoriam</title>
+<meta name="theme-color" content="#000000">
+<meta name="description" content="A listening experience.">
+<link rel="icon" href="icone/croce.svg" type="image/svg+xml">
+<link rel="icon" href="icone/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+<!-- Anteprima del link (WhatsApp, Telegram...). Dopo aver pubblicato, sostituisci
+     INDIRIZZO-DEL-SITO con l'indirizzo vero, es. https://in-memoriam.netlify.app -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="In memoriam">
+<meta property="og:description" content="A listening experience.">
+<meta property="og:image" content="INDIRIZZO-DEL-SITO/icone/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="fonts/dela/dela.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. Pagina iniziale -->
+<section id="intro" class="loading">
+  <h1 id="name" aria-label="In memoriam"><svg id="bars" aria-hidden="true"></svg></h1>
+  <p id="counter" aria-hidden="true"><span>loading</span> <b>0</b> <span>%</span></p>
+  <button id="start" type="button"><span>start the listening experience</span>
+    <svg viewBox="0 0 20 24" aria-hidden="true"><path d="M0 0 20 12 0 24Z"/></svg></button>
+</section>
+
+<!-- 2. Ascolto: card a sinistra, Spotify a destra -->
+<main id="listen" inert>
+  <article id="card" aria-live="polite">
+    <div class="card-scroll" id="card-body" tabindex="0"></div>
+  </article>
+  <aside id="side">
+    <div id="player" role="region" aria-label="Spotify player"><div id="spotify"></div></div>
+    <nav id="controls" aria-label="Playlist">
+      <button id="prev" type="button" aria-label="Previous song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h3v18H4zM21 3v18L8 12z"/></svg></button>
+      <button id="next" type="button" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3h3v18h-3zM3 3v18l13-9z"/></svg></button>
+      <a id="open" target="_blank" rel="noopener">Open the playlist on Spotify</a>
+    </nav>
+    <div id="songs"><p id="count"></p><div id="list"></div></div>
+  </aside>
+</main>
+
+<script src="cards.js"></script>
+<script src="script.js"></script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+</body>
+</html>

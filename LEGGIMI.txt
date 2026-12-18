@@ -1,0 +1,22 @@
+IN MEMORIAM
+
+Contenuti
+  Apri cards.js con un editor di testo: in cima ci sono le istruzioni.
+  Le immagini vanno nella cartella "immagini".
+
+Vedere il sito
+  Doppio click su index.html. Se il player di Spotify non parte così,
+  pubblica il sito (sotto) e provalo da lì.
+  index.html?card=12 apre direttamente la card numero 12.
+
+Pubblicare
+  1. In cards.js metti  segnaposto: false
+  2. Trascina l'intera cartella su https://app.netlify.com/drop
+  3. In index.html sostituisci INDIRIZZO-DEL-SITO con l'indirizzo che ti dà
+     Netlify (es. https://in-memoriam.netlify.app) e ripubblica: serve per
+     l'immagine di anteprima quando mandi il link.
+
+Aggiungere una canzone
+  In Spotify: Condividi > Copia link del brano. Il codice dopo /track/
+  (fino al "?") è l'id. Copia un blocco in cards.js e cambia i dati.
+  L'ordine delle card in cards.js è l'ordine in cui il sito suona le canzoni.
