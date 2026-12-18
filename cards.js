@@ -997,7 +997,7 @@ Comunque ho sempre voluto riuscire a fare il ragno di carta come Jack ma non ci 
     artista: "Erika Vikman",
     titolo: "",
     testo: `Ero in macchina in Norvegia con Ottavia e Eleonora. Avevo appena scoperto che Video Games non è originariamente di Trixie Mattel ma di Lana Del Rey. Ero distrutto. Cerco di consolarmi con Ruoska di Kaarja + Erika Vikman, poi mi incuriosisce Erika Vikman e mi chiedo "Chissà che altri canzoni ha fatto". Clicco sul suo nome e vedo: CICCIOLINA. E la parte migliore è che è una bellissima canzone. Erika ha ragione: "Non piangere per me Argentina, la vita è bella quando la vivi come Cicciolina".`,
-    immagini: ["Cicciolina.jpg"],
+    immagini: ["Cicciolina.JPG"],
   },
 
   // 93
